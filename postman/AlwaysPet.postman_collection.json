@@ -1,0 +1,101 @@
+{
+  "info": {
+    "name": "AlwaysPet .NET API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET Clinicas",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5118/api/clinicas"
+      }
+    },
+    {
+      "name": "GET Clinica por ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5118/api/clinicas/1"
+      }
+    },
+    {
+      "name": "GET Clinicas por Cidade",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5118/api/clinicas/cidade/São Paulo"
+      }
+    },
+    {
+      "name": "GET Clinicas por Especialidade",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5118/api/clinicas/especialidade/Dermatologia"
+      }
+    },
+    {
+      "name": "POST Clinica",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Clyvo Vet Mooca\",\n  \"cidade\": \"São Paulo\",\n  \"especialidade\": \"Ortopedia\",\n  \"telefone\": \"1130003000\"\n}"
+        },
+        "url": "http://localhost:5118/api/clinicas"
+      }
+    },
+    {
+      "name": "PUT Clinica",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"Clyvo Vet Mooca Atualizada\",\n  \"cidade\": \"São Paulo\",\n  \"especialidade\": \"Ortopedia\",\n  \"telefone\": \"1130003999\"\n}"
+        },
+        "url": "http://localhost:5118/api/clinicas/1"
+      }
+    },
+    {
+      "name": "DELETE Clinica",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:5118/api/clinicas/2"
+      }
+    },
+    {
+      "name": "GET Pets",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:5118/api/pets"
+      }
+    },
+    {
+      "name": "POST Pet",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"tutorId\": 1,\n  \"nome\": \"Rex\",\n  \"especie\": \"Cachorro\",\n  \"raca\": \"Golden Retriever\",\n  \"idade\": 5,\n  \"status\": \"ATIVO\"\n}"
+        },
+        "url": "http://localhost:5118/api/pets"
+      }
+    }
+  ]
+}

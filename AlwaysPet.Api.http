@@ -1,0 +1,16 @@
+@AlwaysPet_HostAddress = http://localhost:5118
+
+GET {{AlwaysPet_HostAddress}}/api/tutores
+Accept: application/json
+
+###
+GET {{AlwaysPet_HostAddress}}/api/pets
+Accept: application/json
+
+###
+GET {{AlwaysPet_HostAddress}}/api/clinicas
+Accept: application/json
+
+###
+GET {{AlwaysPet_HostAddress}}/api/consultas
+Accept: application/json
